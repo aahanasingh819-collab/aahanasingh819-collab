@@ -1,72 +1,45 @@
-<div align="center">
-  <img src="assets/hero.svg" alt="Aahana Singh — backend systems" width="100%" />
-</div>
+<p align="center">
+<a href="https://aahanasingh819-collab.github.io/aahanasingh819-collab/"><img src="./banner.svg" width="100%" alt="Aahana Singh · Backend engineering and API performance · Computer Science at Chandigarh University, class of 2029 · Open to internships"></a>
+</p>
 
-<br>
+<p align="center">
+<a href="https://aahanasingh819-collab.github.io/aahanasingh819-collab/"><img width="225" src="./portfolio.svg" alt="PORTFOLIO · VISIT WEBSITE"></a>
+<a href="https://aahanasingh819-collab.github.io/aahanasingh819-collab/Aahana-Singh-Resume.pdf"><img width="199" src="./resume.svg" alt="DOWNLOAD RÉSUMÉ · PDF"></a>
+<a href="https://www.linkedin.com/in/aahana-singh-9679743a7/"><img width="170" src="./linkedin.svg" alt="LINKEDIN · CONNECT"></a>
+</p>
 
-<table>
-<tr>
-<td width="27%" align="center" bgcolor="#050613"><img src="assets/portrait.webp" alt="Aahana Singh" width="180"/><br><br><b>Aahana Singh</b><br><sub>Software engineering student<br>Tech Lead · Backend builder</sub></td>
-<td valign="middle" bgcolor="#050613">
-<h2>Backend systems with a signal, not noise.</h2>
-<p>I build Python/Django applications, test how they behave under load, and improve them using measured engineering decisions. My current focus is API reliability, database performance, and applied AI.</p>
-<p><code>status: building</code> &nbsp; <code>focus: latency</code> &nbsp; <code>mode: curious</code></p>
-<a href="https://github.com/aahanasingh819-collab"><img src="https://img.shields.io/badge/GITHUB-1543A1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> <a href="https://www.linkedin.com/in/aahana-singh-9679743a7/"><img src="https://img.shields.io/badge/LINKEDIN-A81EE6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</td>
-</tr>
-</table>
+<img src="./about.svg" width="100%" alt="I trace slow requests and test improvements. BuildCU reached 350+ registered users. CREO finished in the top 8 of 800 teams in Hyderabad. My focus on Sentinel is API latency.">
 
-<img src="assets/evidence.svg" width="100%" alt="82% lower monitoring overhead in an isolated benchmark, 350+ BuildCU users, top 8 of 800 teams"/>
+## Featured engineering work
 
-## `01` / selected systems
+<a href="https://sentinel-django-mjaz.onrender.com/#engineering"><img src="./sentinel-panel.svg" width="100%" alt="Sentinel · I helped build a Python SDK and a Django API. In an isolated test, reusing connections cut average monitoring overhead from 78.15 ms to 13.77 ms. Our UUID migration preserved 78,961 records and passed 55 tests."></a>
 
-### `SENTINEL` · request monitoring
+I ran a Locust test with **50 simulated users** and investigated where Sentinel spent time recording requests. In a separate benchmark, reusing PostgreSQL connections reduced the time spent on monitoring by **82.4%**. That figure applies only to the monitoring step in the benchmark.
 
-Co-developed a Python SDK and Django REST API that records response times, status codes and errors in PostgreSQL. I contributed to Locust load testing, database connection reuse, profiling experiments and the permanent app ID migration.
+[Engineering notes](https://sentinel-django-mjaz.onrender.com/#engineering) · [Live dashboard](https://sentinel-django-mjaz.onrender.com/)
 
-`78.15 ms → 13.77 ms` average monitoring overhead in an isolated connection-reuse benchmark (**about 82% lower**). The migration preserved **78,961 records** and passed **55 tests**. This is a benchmark result, not a blanket production claim.
+## Selected projects
 
-[Engineering notes](https://sentinel-django-mjaz.onrender.com/#engineering)
+<a href="https://buildcu.in/"><img src="./buildcu-panel.svg" width="100%" alt="BuildCU · I co-built a Django and PostgreSQL platform where 350+ registered students can publish projects and find teammates."></a>
 
-### `BUILDCU` · student collaboration
+<a href="https://github.com/aahanasingh819-collab/CREO"><img src="./creo-panel.svg" width="100%" alt="CREO · As Tech Lead of Team Night Debuggers, I helped build APIs and models for a creative marketplace. We placed in the top 8 of 800 teams at ByteXL hacXLerate in Hyderabad."></a>
 
-Co-built and deployed a Django/PostgreSQL platform used by **350+ registered students** to publish projects, discover skills and find collaborators. Contributed to authentication, database models, deployment, user uploads and production debugging.
+<p align="right"><a href="https://creo-0rfd.onrender.com/">Live demo ↗</a> · <a href="https://github.com/aahanasingh819-collab/CREO">Source code ↗</a></p>
 
-[Live site](https://buildcu.in/)
+<a href="https://github.com/aahanasingh819-collab/VivaBot"><img src="./vivabot-panel.svg" width="100%" alt="VivaBot · An AI viva practice app that asks questions about a report, evaluates answers and saves feedback."></a>
 
-### `CREO` · creative talent marketplace
+<p align="right"><a href="https://vivabot-yn83.onrender.com/">Live demo ↗</a> · <a href="https://github.com/aahanasingh819-collab/VivaBot">Source code ↗</a></p>
 
-Co-developed an AI-assisted marketplace with Gemini-generated project briefs and seven-criteria portfolio ranking. Served as Tech Lead of Team Night Debuggers during the project.
+<a href="https://github.com/aahanasingh819-collab/Order-detector"><img src="./order-panel.svg" width="100%" alt="Order Detector · Explainable risk scores for e-commerce orders with optional Gemini summaries."></a>
 
-[Source](https://github.com/aahanasingh819-collab/CREO) · [Demo](https://creo-0rfd.onrender.com/)
+## Skills and learning
 
-### `VIVABOT` · AI viva practice
+<img src="./toolkit-panel.svg" width="100%" alt="Python, Django, Django REST Framework, PostgreSQL, REST APIs, Redis, Celery, Docker, Locust, Git, HTML, CSS, JavaScript and Gemini API.">
 
-Co-developed a Django/Gemini application that generates practice questions, evaluates answers and gives instant feedback.
+## Hackathons
 
-[Source](https://github.com/aahanasingh819-collab/VivaBot) · [Demo](https://vivabot-yn83.onrender.com/)
+**ByteXL hacXLerate 2026, Hyderabad** · I led Team Night Debuggers on CREO. Our team finished in the top 8 out of 800 teams. [Photo from the final](./hacxlerate.jpg)
 
-## `02` / toolkit
+**Smart India Hackathon 2026** · Selected in the university’s internal round.
 
-<table>
-<tr><td><b>BACKEND</b></td><td>Python · Django · Django REST Framework · REST APIs · Django ORM</td></tr>
-<tr><td><b>DATA / PERFORMANCE</b></td><td>PostgreSQL · SQLite · Redis · Celery · Locust · load testing · connection reuse</td></tr>
-<tr><td><b>INFRASTRUCTURE</b></td><td>Docker · Git · GitHub · Linux · Railway · Render</td></tr>
-<tr><td><b>WEB / AI</b></td><td>HTML · CSS · JavaScript · Java · Google Gemini API · prompt engineering</td></tr>
-</table>
-
-## `03` / milestones
-
-- **Top 8 of 800 teams** at ByteXL hacXLerate, Hyderabad, with CREO.
-- **Tech Lead** of Team Night Debuggers — technical decisions, collaboration and presentation.
-- **Selected** in the university internal round of Smart India Hackathon 2026.
-- B.Tech Computer Science & Engineering, Chandigarh University (2025–2029).
-
-<div align="center">
-  <img src="assets/neon-tunnel.webp" alt="Neon cyber tunnel" width="100%" />
-  <br><sub>build → measure → improve</sub>
-</div>
-
-<br>
-
-<div align="center"><b>Interested in backend engineering, performance work and practical AI systems.</b></div>
+<a href="https://aahanasingh819-collab.github.io/aahanasingh819-collab/"><img src="./footer-panel.svg" width="100%" alt="Open to backend internships. Visit my portfolio and download my résumé."></a>

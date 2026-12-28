@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" width="1040" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Aahana Singh</title><desc id="desc">Backend engineering, API performance, open to internships; computer science student at Chandigarh University.</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#10283F"/><stop offset=".64" stop-color="#126B64"/><stop offset="1" stop-color="#087C77"/></linearGradient>
+<clipPath id="clip"><rect width="1040" height="390" rx="22"/></clipPath>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#D0FCF2" opacity=".10"/></pattern>
+</defs>
+<g clip-path="url(#clip)"><rect width="1040" height="390" fill="#10283F"/><rect width="1040" height="390" fill="url(#bg)"/>
+<rect width="1040" height="390" fill="url(#dots)"/>
+<path d="M710 390 L935 0 H1040 V390Z" fill="#FFFFFF" opacity=".045"/>
+<path d="M860 390 L1040 60 V390Z" fill="#FFFFFF" opacity=".055"/>
+<circle cx="1010" cy="45" r="155" fill="none" stroke="#C1F6E0" stroke-opacity=".14" stroke-width="2"/>
+<circle cx="1010" cy="45" r="110" fill="none" stroke="#C1F6E0" stroke-opacity=".17"/>
+<rect x="56" y="40" width="242" height="42" rx="21" fill="#B2F6D8"/><text x="177.0" y="68" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#0D4A42" text-anchor="middle">OPEN TO INTERNSHIPS</text><text x="56" y="145" font-family="Arial, Liberation Sans, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF" text-anchor="start">Aahana Singh</text><text x="56" y="202" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#B0F3D7" text-anchor="start">Backend Engineering · API Performance</text><text x="56" y="251" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#E0F5EF" text-anchor="start">I build APIs with Python, Django and PostgreSQL.</text><text x="56" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#E0F5EF" text-anchor="start">I use load tests to find out where requests slow down.</text><path d="M56 315H984" stroke="#A5E9CE" stroke-opacity=".32" stroke-width="2"/><text x="56" y="351" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="500" fill="#B8E7DC" text-anchor="start">Computer Science  ·  Chandigarh University  ·  Class of 2029</text></g></svg>
